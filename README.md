@@ -1,2 +1,1 @@
-# si-me-necesitas
-Lo minimo
+Un boton para que ella me mande un mensaje si me necesita, es mas facil tocar un boton que decir como te sentis...
